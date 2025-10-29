@@ -61,10 +61,4 @@ class SteppingAction : public G4UserSteppingAction
 
 }
 
-<<<<<<< HEAD
-//....oooOO0OOooo...sss.....oooOO0OOooo........oooOO0OOooo........oooOO0OOooo.....sss.
-=======
-//....oooOO0OOooo........oooOO0OOooo........oooOO0OOooo........oooOO0OOooo......
->>>>>>> c077133 (first2)
-
 #endif
